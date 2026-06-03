@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-03T20:43:54 IST" name="Surefire suite" finished-at="2026-06-03T20:45:02 IST" duration-ms="68487">
+    <groups>
+    </groups>
+    <test started-at="2026-06-03T20:43:54 IST" name="Surefire test" finished-at="2026-06-03T20:45:02 IST" duration-ms="68487">
+      <class name="com.testing.AppTest">
+        <test-method signature="conditionboxtest()[pri:0, instance:com.testing.AppTest@159f197]" started-at="2026-06-03T20:43:54 IST" name="conditionboxtest" finished-at="2026-06-03T20:44:05 IST" duration-ms="11911" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- conditionboxtest -->
+        <test-method signature="confirmpasswordtest()[pri:0, instance:com.testing.AppTest@159f197]" started-at="2026-06-03T20:44:05 IST" name="confirmpasswordtest" finished-at="2026-06-03T20:44:12 IST" duration-ms="6754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confirmpasswordtest -->
+        <test-method signature="departmenttest()[pri:0, instance:com.testing.AppTest@159f197]" started-at="2026-06-03T20:44:12 IST" name="departmenttest" finished-at="2026-06-03T20:44:19 IST" duration-ms="6311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- departmenttest -->
+        <test-method signature="emailTest()[pri:0, instance:com.testing.AppTest@159f197]" started-at="2026-06-03T20:44:19 IST" name="emailTest" finished-at="2026-06-03T20:44:24 IST" duration-ms="5871" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emailTest -->
+        <test-method signature="emailTest2()[pri:0, instance:com.testing.AppTest@159f197]" started-at="2026-06-03T20:44:24 IST" name="emailTest2" finished-at="2026-06-03T20:44:31 IST" duration-ms="6250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emailTest2 -->
+        <test-method signature="gendertest()[pri:0, instance:com.testing.AppTest@159f197]" started-at="2026-06-03T20:44:31 IST" name="gendertest" finished-at="2026-06-03T20:44:37 IST" duration-ms="6141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- gendertest -->
+        <test-method signature="mobilenumbertest()[pri:0, instance:com.testing.AppTest@159f197]" started-at="2026-06-03T20:44:37 IST" name="mobilenumbertest" finished-at="2026-06-03T20:44:43 IST" duration-ms="6131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mobilenumbertest -->
+        <test-method signature="pagetest()[pri:0, instance:com.testing.AppTest@159f197]" started-at="2026-06-03T20:44:43 IST" name="pagetest" finished-at="2026-06-03T20:44:50 IST" duration-ms="6866" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pagetest -->
+        <test-method signature="passwordtest()[pri:0, instance:com.testing.AppTest@159f197]" started-at="2026-06-03T20:44:50 IST" name="passwordtest" finished-at="2026-06-03T20:44:56 IST" duration-ms="6607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- passwordtest -->
+        <test-method signature="studentNameTest()[pri:0, instance:com.testing.AppTest@159f197]" started-at="2026-06-03T20:44:56 IST" name="studentNameTest" finished-at="2026-06-03T20:45:02 IST" duration-ms="5564" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- studentNameTest -->
+      </class> <!-- com.testing.AppTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
